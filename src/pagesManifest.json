@@ -1,0 +1,77 @@
+[
+  {
+    "component": "Landing",
+    "route": "/",
+    "title": "Landing"
+  },
+  {
+    "component": "Auth",
+    "route": "/auth",
+    "title": "Sign Up / Login"
+  },
+  {
+    "component": "SubmitIdea",
+    "route": "/submit-idea",
+    "title": "Submit Idea & Ranked Advisors"
+  },
+  {
+    "component": "AdvisorProfiles",
+    "route": "/advisor-profiles",
+    "title": "Advisor Profiles"
+  },
+  {
+    "component": "ProposalStatus",
+    "route": "/proposal-status",
+    "title": "Proposal Submission & Status"
+  },
+  {
+    "component": "StudentDashboard",
+    "route": "/student-dashboard",
+    "title": "Student Dashboard"
+  },
+  {
+    "component": "MilestoneTimeline",
+    "route": "/milestone-timeline",
+    "title": "Milestone Timeline"
+  },
+  {
+    "component": "AIChatbot",
+    "route": "/ai-chatbot",
+    "title": "AI Chatbot"
+  },
+  {
+    "component": "AdminAnalytics",
+    "route": "/admin-analytics",
+    "title": "Admin — Analytics & User Management"
+  },
+  {
+    "component": "MobileScreens",
+    "route": "/mobile",
+    "title": "Mobile Screens"
+  },
+  {
+    "component": "AdvisorDashboard",
+    "route": "/advisor-dashboard",
+    "title": "Advisor Dashboard"
+  },
+  {
+    "component": "AdvisorProposalReview",
+    "route": "/advisor-proposal-review",
+    "title": "Advisor — Proposal Review"
+  },
+  {
+    "component": "AdvisorMilestoneManagement",
+    "route": "/advisor-milestone-management",
+    "title": "Advisor — Milestone Management"
+  },
+  {
+    "component": "RatingsFeedback",
+    "route": "/ratings-feedback",
+    "title": "Ratings & Feedback"
+  },
+  {
+    "component": "NotificationsPanel",
+    "route": "/notifications",
+    "title": "Notifications Panel"
+  }
+]
